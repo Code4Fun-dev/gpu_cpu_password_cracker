@@ -1,0 +1,14 @@
+# Virtual environments (never upload these)
+.venv/
+venv/
+ll_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Big files GitHub rejects (>100MB)
+rockyou.txt
+*.22000
+*.cap
+*.pcap
