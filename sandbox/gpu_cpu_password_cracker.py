@@ -83,7 +83,9 @@ def cpu_dictionary_attack(target_hash, wordlist_path):
         print(f"[-] Wordlist not found: {wordlist_path}")
         return None
 
+    elapsed = time.time() - start_time
     print("[-] Password not found in wordlist.")
+    print(f"[+] Time taken: {elapsed:.4f} seconds")
     return None
 
 

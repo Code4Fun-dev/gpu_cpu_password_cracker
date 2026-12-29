@@ -12,3 +12,6 @@ rockyou.txt
 *.22000
 *.cap
 *.pcap
+
+# Project related files
+crack.pot
