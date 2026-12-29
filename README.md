@@ -72,7 +72,7 @@ Furthermore, in the dictionary test, the wall-time gap between CPU (8.95s) and G
 ## 🛠️ Requirements
 
 - Python 3.10+
-- [Hashcat](https://hashcat.net/hashcat/) (Windows binary) — set the path at the top of the script (or via the `HASHCAT_PATH` env var).
+- [Hashcat](https://hashcat.net/hashcat/) (Windows binary) — set the path at the top of the script.
 - `rockyou.txt` — the famous 2009 RockYou breach wordlist (~14M common passwords). Place it next to the script; the code auto-detects it via `os.path`.
 
 ## 🚀 Usage
