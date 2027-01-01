@@ -80,3 +80,4 @@ Furthermore, in the dictionary test, the wall-time gap between CPU (8.95s) and G
 ```bash
 python gpu_cpu_password_cracker.py
 # Enter password → choose method (1=brute, 2=dict) → choose hardware (1=CPU, 2=GPU)
+ 
